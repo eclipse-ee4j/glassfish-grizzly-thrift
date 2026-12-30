@@ -29,7 +29,7 @@
 
     <groupId>org.glassfish.grizzly</groupId>
     <artifactId>grizzly-thrift</artifactId>
-    <version>1.4.0</version>
+    <version>1.4.1-SNAPSHOT</version>
 
     <name>Grizzly - Thrift</name>
     <description>Java server/client library that integrates the transport layer of Apache Thrift (RPC framework) with Grizzly</description>
@@ -86,7 +86,7 @@
         <connection>scm:git:https://github.com/eclipse-ee4j/glassfish-grizzly-thrift.git</connection>
         <developerConnection>scm:git:git@github.com:eclipse-ee4j/glassfish-grizzly-thrift.git</developerConnection>
         <url>https://github.com/eclipse-ee4j/glassfish-grizzly-thrift</url>
-        <tag>1.4.0</tag>
+        <tag>HEAD</tag>
     </scm>
     <issueManagement>
         <system>GitHub</system>
